@@ -1,6 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "1.14.9",
-  "apk": "https://github.com/christophethomastopovox/topovox-licences/releases/download/v1.14.9/TopoVox.apk",
+  "versionCode": 81,
+  "versionName": "1.16.6",
+  "apk": "https://github.com/christophethomastopovox/topovox-licences/releases/download/v1.16.6/TopoVox.apk",
+  "sha256": "e524dbd6527b49bd728d3a71f858fd3dd2678295ca9a17aef26c9e4dac9afbfe",
   "notes": ""
 }
